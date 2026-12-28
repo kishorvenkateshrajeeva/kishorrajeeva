@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kishor Rajeeva — Content Strategist, Technical Writer &amp; Information Architect</title>
-  <meta name="description" content="I turn ideas, products, and processes into clear writing, structured documentation, and fast websites." />
+  <title>Kishor Rajeeva — Content Strategist &amp; Writer</title>
+  <meta name="description" content="Whitepapers, case studies, sales enablement, and structured documentation. I turn complex products, research, and SME inputs into clear, accurate content." />
   <style>
     :root {
       --bg: #fafafa;
@@ -14,7 +14,6 @@
       --border: #e5e7eb;
       --accent: #0f172a;
       --accent-hover: #1e293b;
-      --highlight-bg: #f1f5f9;
       --max-w: 980px;
     }
 
@@ -110,11 +109,19 @@
       line-height: 1.15;
       letter-spacing: -0.03em;
       max-width: 820px;
-      margin-bottom: 20px;
+      margin-bottom: 16px;
     }
 
-    .hero p {
-      font-size: 1.1rem;
+    .hero .tagline {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 12px;
+      letter-spacing: -0.01em;
+    }
+
+    .hero p.sub {
+      font-size: 1.08rem;
       color: var(--muted);
       max-width: 650px;
       margin-bottom: 32px;
@@ -233,7 +240,7 @@
     .action-strip p {
       font-size: 1rem;
       color: var(--muted);
-      max-width: 520px;
+      max-width: 480px;
     }
 
     /* Portfolio Links */
@@ -263,39 +270,6 @@
       font-size: 0.82rem;
       color: var(--muted);
       margin-top: 2px;
-    }
-
-    /* Novella Spotlight */
-    .spotlight {
-      background: var(--highlight-bg);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 36px 32px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 28px;
-    }
-
-    .spotlight-eyebrow {
-      font-size: 0.78rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--muted);
-      margin-bottom: 8px;
-    }
-
-    .spotlight h2 {
-      font-size: 1.55rem;
-      letter-spacing: -0.02em;
-      margin-bottom: 10px;
-    }
-
-    .spotlight p {
-      font-size: 0.96rem;
-      color: var(--muted);
-      max-width: 560px;
     }
 
     /* Footer */
@@ -340,7 +314,6 @@
         grid-template-columns: 1fr;
       }
 
-      .spotlight,
       .action-strip {
         flex-direction: column;
         align-items: flex-start;
@@ -367,7 +340,6 @@
         <div class="nav-links">
           <a href="#capabilities" class="hide-mobile">Capabilities</a>
           <a href="#portfolio" class="hide-mobile">Portfolio</a>
-          <a href="#novella" class="hide-mobile">Novella</a>
           <a href="#contact" class="nav-cta">Hire Me</a>
         </div>
       </nav>
@@ -378,11 +350,12 @@
     <!-- Hero Section -->
     <section class="hero">
       <div class="container">
-        <h1>Content Strategist, Technical Writer &amp; Information Architect</h1>
-        <p>I turn ideas, products, and processes into clear writing, structured documentation, and fast websites.</p>
+        <h1>Content Strategist &amp; Writer</h1>
+        <p class="tagline">Whitepapers, Case Studies &amp; Sales Enablement</p>
+        <p class="sub">I turn products, primary research, and SME inputs into accurate, AI-ready whitepapers, case studies, enablement assets, and structured documentation.</p>
         <div class="cta-group">
           <a href="#contact" class="btn-primary">Hire Me</a>
-          <a href="https://drive.google.com/file/d/1o-UOXCZ6slfAZz68oa_Z3n7vQbUaEzk7/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn-link">Download Resume &nearr;</a>
+          <a href="https://drive.google.com/file/d/1wBUosufeU7zx1AitQlFE-oPBac6kxIND/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn-link">Download Resume &nearr;</a>
           <a href="https://www.linkedin.com/in/kishorrajeeva/" target="_blank" rel="noopener noreferrer" class="btn-link">LinkedIn &nearr;</a>
         </div>
       </div>
@@ -394,35 +367,34 @@
         <div class="section-label">Core Capabilities</div>
         <div class="grid-3">
           <div class="card">
-            <h3>Product &amp; Brand Marketing</h3>
-            <p>Positioning, product and brand launches, sales enablement, social media, and full-funnel content—whitepapers, case studies, articles, copywriting, video scripts, and visual collateral.</p>
+            <h3>Research, Whitepapers &amp; Enablement</h3>
+            <p>Long-form whitepapers, industry reports, customer case studies, solution briefs, ABM blogs, and sales collateral—backed by SME interviews, primary research, and AI-draft fact verification.</p>
           </div>
           <div class="card">
-            <h3>Technical Docs &amp; Architecture</h3>
-            <p>Enterprise technical writing, information design, and content architecture. I interview SMEs and stakeholders to build clear product docs, help systems, and AI-ready taxonomies.</p>
+            <h3>Technical Docs &amp; Structured Content</h3>
+            <p>Product guides, architecture reports, website information architecture, and clean, version-controlled documentation built with Markdown, JSON, HTML/CSS, and Git.</p>
           </div>
           <div class="card">
-            <h3>Executive Voice &amp; Thought Leadership</h3>
-            <p>Turning founder and leadership expertise into sharp social posts, op-eds, newsletters, speeches, and video scripts—backed by lean, zero-bloat web publishing when you need it shipped fast.</p>
+            <h3>Executive Voice &amp; Reports</h3>
+            <p>Translating founder and leadership expertise into sharp LinkedIn thought leadership, institutional annual reports, executive newsletters, pitch decks, and product video scripts.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Resume Action Strip -->
+<!-- Resume Action Strip -->
     <section id="resume">
       <div class="container">
         <div class="action-strip">
-          <p><strong>Assess my career history.</strong> Download my resume or reach out.</p>
+          <p><strong>Assess my career history.</strong> Download my resume or reach out directly.</p>
           <div class="cta-group">
-            <a href="https://drive.google.com/file/d/1o-UOXCZ6slfAZz68oa_Z3n7vQbUaEzk7/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn-secondary">Download Resume &nearr;</a>
-            <a href="https://www.linkedin.com/in/kishorrajeeva/" target="_blank" rel="noopener noreferrer" class="btn-secondary">LinkedIn &nearr;</a>
+            <a href="https://drive.google.com/file/d/1wBUosufeU7zx1AitQlFE-oPBac6kxIND/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn-secondary">Download Resume &nearr;</a>
             <a href="mailto:kishorvr@gmail.com" class="btn-primary">Hire Me</a>
           </div>
         </div>
       </div>
     </section>
-
+    
     <!-- Selected Portfolio -->
     <section id="portfolio">
       <div class="container">
@@ -447,9 +419,9 @@
             </ul>
           </div>
 
-          <!-- B2B Blogs & Sales Enablement -->
+          <!-- Blogs & Sales Enablement -->
           <div class="card">
-            <h3>B2B Blogs &amp; Sales Enablement</h3>
+            <h3>Blogs &amp; Sales Enablement</h3>
             <ul class="portfolio-list">
               <li>
                 <a href="https://draup.com/sales/blog/ai-powered-sales-intelligence-for-faster-account-level-engagement/" target="_blank" rel="noopener noreferrer">AI-Powered Sales Intelligence</a>
@@ -460,7 +432,7 @@
                 <span>Draup &mdash; ABM motion strategy</span>
               </li>
               <li>
-                <a href="https://www.youtube.com/watch?v=SROnOiWVo4E" target="_blank" rel="noopener noreferrer">B2B Video Scripting Sample</a>
+                <a href="https://www.youtube.com/watch?v=SROnOiWVo4E" target="_blank" rel="noopener noreferrer">Product Video Scripting Sample</a>
                 <span>Draup &mdash; Video content series</span>
               </li>
             </ul>
@@ -489,34 +461,20 @@
             </ul>
           </div>
 
-          <!-- Products & Lab -->
+          <!-- Structured Content & Lab -->
           <div class="card">
-            <h3>Products &amp; Lab</h3>
+            <h3>Structured Content &amp; Lab</h3>
             <ul class="portfolio-list">
               <li>
                 <a href="https://samatvam.systems/cities" target="_blank" rel="noopener noreferrer">Indian Cities Infrastructure Database</a>
-                <span>Neighbourhood-wise information architecture</span>
+                <span>Markdown, JSON &amp; static web architecture across 50+ cities</span>
               </li>
               <li>
                 <a href="https://arthasense.carrd.co/" target="_blank" rel="noopener noreferrer">ArthaSense / Finance Tracker</a>
-                <span>Product branding, positioning &amp; landing page</span>
+                <span>Product positioning &amp; landing page copy</span>
               </li>
             </ul>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Upcoming Novella Spotlight -->
-    <section id="novella">
-      <div class="container">
-        <div class="spotlight">
-          <div>
-            <div class="spotlight-eyebrow">Pre-Launch: Novella (Jan 4)</div>
-            <h2><em>The Great Extraction</em> (Speculative Novella)</h2>
-            <p>A 12,000+ word systems-thinking retelling of the Samudra Manthana through the eyes of a non-participant observer.</p>
-          </div>
-          <a href="/novella" target="_blank" rel="noopener noreferrer" class="btn-primary" style="white-space: nowrap;">Read: Jan 4 Novella &rarr;</a>
         </div>
       </div>
     </section>
@@ -526,12 +484,12 @@
   <footer id="contact">
     <div class="container">
       <div class="contact-box">
-        <h2>Available for technical writing, content strategy, product marketing, and documentation roles (India / Remote).</h2>
+        <h2>Available for content strategy, whitepapers, sales enablement, and technical documentation roles (India / Remote).</h2>
         <div class="footer-links">
           <a href="mailto:kishorvr@gmail.com">Hire Me (Email)</a>
           <a href="https://drive.google.com/file/d/1o-UOXCZ6slfAZz68oa_Z3n7vQbUaEzk7/view?usp=sharing" target="_blank" rel="noopener noreferrer">Download Resume &nearr;</a>
           <a href="https://www.linkedin.com/in/kishorrajeeva/" target="_blank" rel="noopener noreferrer">LinkedIn &nearr;</a>
-          <a href="/novella" target="_blank" rel="noopener noreferrer">Pre-Launch: Novella (Jan 4) &rarr;</a>
+          <a href="/novella" target="_blank" rel="noopener noreferrer">Personal Fiction &rarr;</a>
         </div>
         <div class="copyright">&copy; 2026 Kishor Rajeeva</div>
       </div>
